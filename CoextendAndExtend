@@ -169,4 +169,5 @@ def StrongSplitterTheorem(mat):
                                 print('')
                                 listOfMatroids.append(L)
 
+#Run the StrongSpliiterTheorem using the rank-3 whirl
 StrongSplitterTheorem(Whirl)
